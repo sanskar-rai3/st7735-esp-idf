@@ -356,6 +356,10 @@ static esp_err_t tft_init_sequence(void)
     return ESP_OK;
 }
 
+uint16_t rgb888_to_rgb565(uint8_t r, uint8_t g, uint8_t b) {
+    return ((uint16_t)(r & 0xF8) << 8) | ((uint16_t)(g & 0xFC) << 3) | (b >> 3);
+}
+
 esp_err_t st7735_init(const ST7735_Config *config)
 {
     esp_err_t err;
