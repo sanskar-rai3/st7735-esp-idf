@@ -12,7 +12,7 @@
 #include "esp_err.h"
 #include "esp_log.h"
 
-/*  Enable debug mode */
+/* Enable debug mode */
 // #define ST7735_DEBUG
 
 /* ST7735 Commands */
