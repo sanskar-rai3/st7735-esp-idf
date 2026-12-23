@@ -1,4 +1,4 @@
-version: "1.0.3"
+version: "1.0.4"
 description: "A lightweight ST7735 TFT display driver for ESP-IDF"
-url: "https://github.com/sanskar-rai3/esp-idf-st7735_lib"
+url: "https://github.com/sanskar-rai3/st7735-esp-idf"
 license: "MIT"
