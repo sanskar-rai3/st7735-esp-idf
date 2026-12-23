@@ -2,6 +2,7 @@
 #define ST7735_H
 
 #include <stdint.h>
+#include <stddef.h>
 
 #include "driver/gpio.h"
 #include "driver/spi_master.h"
